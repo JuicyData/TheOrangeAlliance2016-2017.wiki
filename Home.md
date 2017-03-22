@@ -6,4 +6,4 @@ The Orange Alliance.
 
 The Data is Juicy!
 
-/play nyan
+:yum:
