@@ -13,7 +13,7 @@ In this article:
 ---
 
 ### SSH
-To connect to the server via SSH use the command:
+To connect to the server via SSH use the command:  
 `ssh -p [port] [hostname]@[hostIP]`
 
 
