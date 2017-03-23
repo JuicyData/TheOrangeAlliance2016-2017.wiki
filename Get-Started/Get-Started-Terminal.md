@@ -2,12 +2,11 @@
 
 Terminal, command line, is the interface used to connect to the server and run programs. Knowing how to use terminal is necessary to develop backend.
 
-You will learn:
-* How to connect to the server via SSH
-* Where files are located on the server
-* How to navigate to those files
-* How to run python scripts though terminal
-* Other useful information
+In this article:
+* SSH
+* Navigation
+* Executing Scripts
+* Other Things
 
 ---
 
@@ -15,9 +14,6 @@ You will learn:
 
 ## Directorys
 
-## Navigation
-
 ## Executing Scripts
 
-## Other
-
+## Other Things
