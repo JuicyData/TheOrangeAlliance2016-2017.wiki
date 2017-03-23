@@ -12,6 +12,8 @@ You should either have PuTTY or Terminal, a program with SSH server capabilities
 
 ### Resources
 * [Directories](#directories) - Where all the files are located
+* [Cheat Sheet](#cheat sheet) - You really can't figure it out
+* [Tutorials](#tutorials) - You know you're awesome when you go beyond this wiki page
 
 ---
 
@@ -22,7 +24,7 @@ You can connect to the server with the `ssh` command:
 ````bash  
 $ ssh -p [port] [hostname]@[hostIP]
 ````  
-If successful you will be in the home directory for the user
+If successful you will be in the home directory for the user which is `~/.`
 
 ### Navigation  
 There are certain commands you should be familiar with: 
@@ -116,3 +118,20 @@ There are currently two directories you'll ever need:
 `/var/www/html`  
 I have only been to that directory once: when getting the `pwd` for it to paste here  
 **Advice:** `/` at the beginning means root directory, the directory that holds all other directories  
+
+### Cheat Sheet (Backend)
+If you're reading this then stop and go back and figure out how to do it; if you are coming back then: Welcome.
+1. Run the `ssh` command
+2. Go to backend workspace directory: `cd /developer/TheOrangeAlliance/python`
+3. Check you're in the right directory: `pwd`
+4. Use `ls` to find your python script
+4. Running your script: `python myPythonScript.py`  
+**Disclaimer:** I cannot guess your script name, replace `myPythonScript.py` with whatever your python script is called, this is a case-sensitive command 
+5. Stuck in python, do you deserve it? Use Control-C to attempt to interrupt python
+6. When you're done do `exit`
+7. Go look at some [tutorials](#tutorials)
+
+### Tutorials
+I'm glad you are here
+
+🙃 
