@@ -60,3 +60,4 @@ Some other commands that will help you:
 * [man](#man) - Display manual for command
 * [cd](#cd) - Change the current directory
 * [ls](#ls) - List directory contents
+
