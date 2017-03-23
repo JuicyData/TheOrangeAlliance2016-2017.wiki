@@ -99,3 +99,14 @@ $ rm [file]
 ````
 **WARNING:** Use carefully, files will be completely deleted and unrecoverable; use option `-R` to remove directories.
 
+---
+
+### Directories
+There are currently two directories you'll ever need:
+#### Backend (Python):  
+`/developer/TheOrangeAlliance/python`  
+#### Frontend (HTML, CSS, AJAX, PHP):  
+`/var/www/html`  
+I have only been to that directory once: when getting the `pwd` for it to paste here  
+**Advice:** `/` at the beginning means root directory, the directory that holds all other directories  
+
