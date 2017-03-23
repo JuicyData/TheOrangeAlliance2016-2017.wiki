@@ -1,9 +1,1 @@
-# Welcome to the TheOrangeAlliance wiki!
-
-FIRST Tech Challenge.
-
-The Orange Alliance.
-
-The Data is Juicy!
-
-:yum:
+# Welcome to the TheOrangeAlliance Terminal Part 2!
