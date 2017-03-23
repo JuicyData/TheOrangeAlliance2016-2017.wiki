@@ -44,7 +44,11 @@ To move into a directory called `dir`:
 ````bash
 $ cd dir
 ````
-
+#### Tip
+You can use `cd` in many combinations as:
+````bash
+$ cd ../../dir1/dir2
+````bash
 
 ### Scripts
 You can use theses commands once in the correct directory:  
