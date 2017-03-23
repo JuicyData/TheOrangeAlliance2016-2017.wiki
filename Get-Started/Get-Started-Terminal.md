@@ -4,11 +4,14 @@ Terminal, command line, is the interface used to connect to the server and run p
 
 You should either have PuTTY or Terminal, a program with SSH server capabilities.
 
-In this article:  
+### Commands
 * [SSH](#ssh) - Connect to the server via SSH
 * [Navigation](#navigation) - Navigate to development directories
 * [Scripts](#scripts) - Execute scripts
 * [Other](#other) - Other useful commands
+
+### Resources
+* [Directories](#directories) - Where all the files are located
 
 ---
 
@@ -38,6 +41,7 @@ Change the current directory:
 ````bash
 $ cd [dir]
 ````
+**Advice:** if you want to go to the home directory, in the case you are lost, do not enter a `dir`
 To move up a directory:
 ````bash
 $ cd ..
@@ -69,10 +73,29 @@ $ ls -laG
 ### Scripts
 You can use theses commands once in the correct directory:  
 * [python](#python) - Python interpreter, running python scripts
-* [nano](#nano) - Another editor that can be used in the command line
+
+#### python
+Use the `python` command to run a python script:
+````bash
+$ python [python_script]
+````
+**Advice:** Stuck in your python? use Control-C to interrupt the script
 
 ### Other (in progress)
 Some other commands that will help you:  
 * [man](#man) - Display manual for command
-* [rm](#rm) - Remove a file...
-* [ls](#ls) - List directory contents
+* [rm](#rm) - Remove a file
+
+#### man
+Display manual for command, you can find help right in terminal:
+````bash
+$ man [command]
+````
+
+#### rm
+Removes a file:
+````bash
+$ rm [file]
+````
+**WARNING:** Use carefully, files will be completely deleted and unrecoverable; use option `-R` to remove directories.
+
