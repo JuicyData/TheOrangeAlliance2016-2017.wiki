@@ -3,8 +3,8 @@
 Terminal, command line, is the interface used to connect to the server and run programs. Knowing how to use terminal is necessary to develop backend.
 
 In this article:
-* SSH
-* Navigation
+[SSH](#SSH)
+[Navigation]
 * Executing Scripts
 * Other Things
 
