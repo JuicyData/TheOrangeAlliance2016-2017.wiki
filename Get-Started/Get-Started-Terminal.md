@@ -13,14 +13,46 @@ In this article:
 ---
 
 ### SSH
-To connect to the server via SSH use the command:
+You can connect to the server with the `ssh` command:
 ````bash  
-ssh -p [port] [hostname]@[hostIP]
+$ ssh -p [port] [hostname]@[hostIP]
 ````  
-This will connect you to the server
+If successful you will be in the home directory for the user
 
-### Navigation
+### Navigation  
+There are certain commands you should be familiar with: 
+* [pwd](#pwd) - Return's working directory
+* [cd](#cd) - Change the current directory
+* [ls](#ls) - List directory contents
+
+#### pwd  
+Return's working directory; shows you where you are:
+````bash
+$ pwd
+````
+
+#### cd
+Change the current directory:
+````bash
+$ cd [dir]
+````
+To move up a directory:
+````bash
+$ cd ..
+````
+To move into a directory called `dir`:
+````bash
+$ cd dir
+````
+
 
 ### Scripts
+You can use theses commands once in the correct directory:  
+* [python](#python) - Python interpreter, running python scripts
+* [nano](#nano) - Another editor that can be used in the command line
 
 ### Other
+Some other commands that will help you:  
+* [man](#man) - Display manual for command
+* [cd](#cd) - Change the current directory
+* [ls](#ls) - List directory contents
