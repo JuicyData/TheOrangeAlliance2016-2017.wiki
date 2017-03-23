@@ -5,17 +5,29 @@ Terminal, command line, is the interface used to connect to the server and run p
 In this article:  
 [SSH](#SSH)  
 [Navigation](#Navigation)  
-[Executing Scripts](#Executing Scripts)  
+[Scripts](#Scripts)  
 [Other](#Other)  
 
 ---
 
 ### SSH
 
-Location
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+Location  
+
 
 ### Navigation
 
-### Executing Scripts
+### Scripts
 
 ### Other
