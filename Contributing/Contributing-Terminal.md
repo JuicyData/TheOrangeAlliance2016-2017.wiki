@@ -1,1 +1,118 @@
-# Welcome to the TheOrangeAlliance Terminal Part 2!
+### Welcome to terminal!
+
+Terminal, command line, is the interface used to connect to the server and run programs. Knowing how to use terminal is necessary to develop backend.
+
+You should either have PuTTY or Terminal, a program with SSH server capabilities.
+
+### Commands
+* [SSH](#ssh) - Connect to the server via SSH
+* [Navigation](#navigation) - Navigate to development directories
+* [Scripts](#scripts) - Execute scripts
+* [Other](#other) - Other useful commands
+
+### Resources
+* [Directories](#directories) - Where all the files are located
+
+---
+
+**WARNING** Mostly everything in terminal is case-sensitive!
+
+### SSH
+You can connect to the server with the `ssh` command:
+````bash  
+$ ssh -p [port] [hostname]@[hostIP]
+````  
+If successful you will be in the home directory for the user
+
+### Navigation  
+There are certain commands you should be familiar with: 
+* [pwd](#pwd) - Return's working directory
+* [cd](#cd) - Change the current directory
+* [ls](#ls) - List directory contents
+
+#### pwd  
+Return's working directory; shows you where you are:
+````bash
+$ pwd
+````
+
+#### cd
+Change the current directory:
+````bash
+$ cd [dir]
+````
+**Advice:** if you want to go to the home directory, in the case you are lost, do not enter a `dir`
+To move up a directory:
+````bash
+$ cd ..
+````
+To move into a directory called `dir`:
+````bash
+$ cd dir
+````
+##### Tip
+You can use `cd` in many combinations as:
+````bash
+$ cd ../../dir1/dir2
+````
+
+#### ls
+You can use `ls` to see files and directory in your current directory:
+````bash
+$ ls 
+````
+##### Tip
+To see more information such as: hidden directors `.dir`, permissions, and in a list with color use options:
+````bash
+$ ls -laG
+````
+* l - Option: ls present in a list
+* a - Option: ls shows more/all information
+* G - Option: ls returns with a color scheme
+
+### Scripts
+You can use theses commands once in the correct directory:  
+* [python](#python) - Python interpreter, running python scripts
+
+#### python
+Use the `python` command to run a python script:
+````bash
+$ python [python_script]
+````
+**Advice:** Stuck in your python? use Control-C to interrupt the script
+
+### Other
+Some other commands that will help you:  
+* [man](#man) - Display manual for command
+* [rm](#rm) - Remove a file
+* [exit](#exit) - Logs you out of your user
+
+#### man
+Display manual for command, you can find help right in terminal:
+````bash
+$ man [command]
+````
+
+#### rm
+Removes a file:
+````bash
+$ rm [file]
+````
+**WARNING:** Use carefully, files will be completely deleted and unrecoverable; use option `-R` to remove directories.
+
+#### exit
+Logs you out of your user, you can use this to exit the user `root` and go back into your own user
+````bash
+$ exit
+````
+
+---
+
+### Directories
+There are currently two directories you'll ever need:
+#### Backend (Python):  
+`/developer/TheOrangeAlliance/python`  
+#### Frontend (HTML, CSS, AJAX, PHP):  
+`/var/www/html`  
+I have only been to that directory once: when getting the `pwd` for it to paste here  
+**Advice:** `/` at the beginning means root directory, the directory that holds all other directories  
