@@ -1,14 +1,14 @@
 
-# [Home](/home.md)
+# [Home](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/home.md)
 
-[Get Started](/get-started.md)
+[Get Started](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started.md)
 
-* [Terminal](/get-started/terminal.md)
+* [Terminal](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started/terminal.md)
 
-* [Python](/get-started/python.md)
+* [Python](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started/python.md)
 
-[Contributing](/contributing.md)
+[Contributing](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/contributing.md)
 
-* [HTML](/contributing/html.md)
+* [HTML](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/contributing/html.md)
 
-* [Python](/contributing/python.md)
+* [Python](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/contributing/python.md)
