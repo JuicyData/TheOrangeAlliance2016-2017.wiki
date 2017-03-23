@@ -1,9 +1,9 @@
 
-# [Home](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/home.md)
+# [Home](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Home)
 
-[Get Started](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started.md)
+[Get Started](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Get-Started)
 
-* [Terminal](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started/terminal.md)
+* [Terminal](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started/Get-Started-Terminal)
 
 * [Python](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/get-started/python.md)
 
