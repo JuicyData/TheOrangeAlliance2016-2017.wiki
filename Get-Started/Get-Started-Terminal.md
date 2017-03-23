@@ -81,10 +81,11 @@ $ python [python_script]
 ````
 **Advice:** Stuck in your python? use Control-C to interrupt the script
 
-### Other (in progress)
+### Other
 Some other commands that will help you:  
 * [man](#man) - Display manual for command
 * [rm](#rm) - Remove a file
+* [exit](#exit) - Logs you out of your user
 
 #### man
 Display manual for command, you can find help right in terminal:
@@ -99,6 +100,12 @@ $ rm [file]
 ````
 **WARNING:** Use carefully, files will be completely deleted and unrecoverable; use option `-R` to remove directories.
 
+#### exit
+Logs you out of your user, you can use this to exit the user `root` and go back into your own user
+````bash
+$ exit
+````
+
 ---
 
 ### Directories
@@ -109,4 +116,3 @@ There are currently two directories you'll ever need:
 `/var/www/html`  
 I have only been to that directory once: when getting the `pwd` for it to paste here  
 **Advice:** `/` at the beginning means root directory, the directory that holds all other directories  
-
