@@ -15,27 +15,6 @@ You should either have PuTTY or Terminal, a program with SSH server capabilities
 
 ---
 
-**WARNING** Mostly everything in terminal is case-sensitive!
-
-### SSH
-You can connect to the server with the `ssh` command:
-````bash  
-$ ssh -p [port] [hostname]@[hostIP]
-````  
-If successful you will be in the home directory for the user
-
-### Navigation  
-There are certain commands you should be familiar with: 
-* [pwd](#pwd) - Return's working directory
-* [cd](#cd) - Change the current directory
-* [ls](#ls) - List directory contents
-
-#### pwd  
-Return's working directory; shows you where you are:
-````bash
-$ pwd
-````
-
 #### cd
 Change the current directory:
 ````bash
