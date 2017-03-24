@@ -9,10 +9,6 @@ You should either have PuTTY or Terminal, a program with SSH server capabilities
 * [Navigation](#navigation) - Navigate to development directories
 * [Scripts](#scripts) - Execute scripts
 * [Other](#other) - Other useful commands
-
-### Resources
-* [Directories](#directories) - Where all the files are located
-
 ---
 
 #### cd
