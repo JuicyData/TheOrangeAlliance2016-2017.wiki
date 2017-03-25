@@ -3,7 +3,7 @@
 
 [Contributing](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing)
 
-* [Local Development](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Local-Development-Envioment)
+* [Local Development](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Local-Development-Environment)
 
 * [Terminal](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing-Terminal)
 
