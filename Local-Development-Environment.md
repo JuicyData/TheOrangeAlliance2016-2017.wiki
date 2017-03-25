@@ -5,17 +5,17 @@ Setting up a local development environment is an important step to start develop
 Programs to install:
 * [Python](#python)
 * [PyMongo](#pymongo) (a driver for python)
-* [Github Desktop](#github desktop)
+* [Github Desktop](#github)
 * [Sublime](#sublime) (or any editor you prefer)
 
 
-###Python
+### Python
 
-###PyMongo
+### PyMongo
 
-###Github
+### Github
 
-###Sublime
+### Sublime
 
 
 
