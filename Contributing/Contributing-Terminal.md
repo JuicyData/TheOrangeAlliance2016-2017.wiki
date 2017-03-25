@@ -73,7 +73,7 @@ $ ls -laG
 * G - Option: ls returns with a color scheme
 
 ### Scripts
-You can use theses commands once in the correct directory:  
+You can use these commands once in the correct directory:  
 * [python](#python) - Python interpreter, running python scripts
 
 #### python
