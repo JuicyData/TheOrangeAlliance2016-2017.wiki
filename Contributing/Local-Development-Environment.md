@@ -30,8 +30,6 @@ Yay now you have all the programs you need to develop! All you need next are the
 
 Once installed go to the [repository](/TheOrangeAllianceNet/TheOrangeAlliance) and go to 'clone or download' then click desktop to open it in GitHub Desktop. 
 
-![Imagine a picture showing you what you want to see.](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Clone-Or-Download.png)
-
 **If you are a cool cat** you can just use [git](https://www.codecademy.com/learn/learn-git) in terminal. Or you can use [Source Tree](https://www.sourcetreeapp.com) which is a more complex GitHub Desktop.
 
 ### Sublime
