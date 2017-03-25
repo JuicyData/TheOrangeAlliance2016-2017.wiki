@@ -12,7 +12,7 @@ You should either have PuTTY or Terminal, a program with SSH server capabilities
 
 ### Resources
 * [Directories](#directories) - Where all the files are located
-* [Cheat Sheet](#cheat sheet) - You really can't figure it out
+* [Other](#other) - You really can't figure it out
 * [Tutorials](#tutorials) - You know you're awesome when you go beyond this wiki page
 
 ---
