@@ -13,7 +13,7 @@ Programs to install:
 
 ### PyMongo
 
-### Github
+### Github Desktop
 
 ### Sublime
 
