@@ -1,8 +1,23 @@
-### Welcome to locl development!
+Setting up a local development environment is an important step to start developing. This page will outline how to set up the minimalistic development environment for The Orange Alliance. Supported development platforms are: HTML, CSS, and Python.
 
-Terminal, command line, is the interface used to connect to the server and run programs. Knowing how to use terminal is necessary to develop backend.
+## OS X
 
-You should either have PuTTY or Terminal, a program with SSH server capabilities.
+Programs to install:
+* [Python](#python)
+* [PyMongo](#pymongo) (a driver for python)
+* [Github Desktop](#github desktop)
+* [Sublime](#sublime) (or any editor you prefer)
+
+
+###Python
+
+###PyMongo
+
+###Github
+
+###Sublime
+
+
 
 ### Commands
 * [SSH](#ssh) - Connect to the server via SSH
