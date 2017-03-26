@@ -9,7 +9,7 @@ Refer to the side bar for documentation.
 ## About us
 
 ### Who we are
-_The Orange Alliance_ was founded and developed by [Cameron DeMille](/CameronDeMille), [Michael Leonffu](/MichaelLeonffu), and [Ryan Nemiroff](/RyGuy101). Now the development team includes FTC#8097 Botcats, FTC#9261 Level Up, and FTC#10809 Crow Force 5. 
+_The Orange Alliance_ was founded and developed by [Cameron DeMille](/CameronDeMille), [Michael Leonffu](/MichaelLeonffu), and [Ryan Nemiroff](/RyGuy101). Logo designed by Anna Li. Now the development team includes FTC#8097 Botcats, FTC#9261 Level Up, and FTC#10809 Crow Force 5. 
 
 Mentors/Sponsors: (TBA)
 
