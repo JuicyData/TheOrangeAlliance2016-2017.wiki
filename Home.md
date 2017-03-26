@@ -1,5 +1,7 @@
 # Welcome to the TheOrangeAlliance wiki!
 
+The Orange Alliance is a FTC, FIRST Tech Challenge, data analysis and reporting tool 
+
 FIRST Tech Challenge.
 
 The Orange Alliance.
