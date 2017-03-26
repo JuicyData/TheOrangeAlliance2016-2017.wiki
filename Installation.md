@@ -35,6 +35,8 @@ $ cd /var/www/html | ls -laG
 
 #### PHPxMongoDB
 
+http://blog.programster.org/debian-8-install-mongodb-php-driver/
+
 ````bash
 $ sudo apt-get install php5-dev php5-cli php-pear -y
 ````
