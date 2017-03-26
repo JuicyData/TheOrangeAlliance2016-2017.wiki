@@ -1,5 +1,5 @@
 
-# [Home](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Home)
+[Home](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Home)
 
 [Contributing](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing)
 
