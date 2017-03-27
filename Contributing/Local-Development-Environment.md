@@ -46,7 +46,7 @@ Programs to install:
 * [Sublime](#sublime) (or any editor you prefer)
 
 ### Python
-To install python click the link below to download the installation file. Make sure to download the **2.7.X** version
+To install python click the link below to download the installation file. Make sure to download the **2.7.X** version.
 
 [Python Download page](https://www.python.org/downloads/)
 
