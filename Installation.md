@@ -32,21 +32,21 @@ $ ssh -p [port] [hostname]@[hostIP]
 ````  
 **Tip**: you do not have to use SSH, if you open terminal though the graphical interface (if you have a monitor connected to the server) it is the same process.
 
-#### Update
+### Update
 This makes sure you are using the most current version of Raspbian.  
 
 ````bash
 $ sudo apt-get update && sudo apt-get upgrade
 ````
 
-#### Apache2
+### Apache2
 Apache2 is the HTML sever we are using.
 
 ````bash
 $ sudo apt-get install apache2
 ````
 
-#### PHP
+### PHP
 PHP is the script which communicates to the backend database.  
 
 To install PHP:  
@@ -64,7 +64,7 @@ To see contents of the file:
 $ cat index.php
 ````
 
-#### PHPxMongoDB
+### PHPxMongoDB
 In order for PHP to be able to communicate with MongoDB install the PHPxMongoDB driver for PHP.  
 This [article](http://blog.programster.org/debian-8-install-mongodb-php-driver/) does a good brief explanation of the installation process.  
 
@@ -129,7 +129,7 @@ This [article](https://julienrenaux.fr/2015/04/06/changing-apache2-document-root
 After you've complete the article there are certain files you have to make sure have correct permissions.
 Use our [terminal](Contributing-Terminal) wiki to make sure every folder between `/` and `html` in _The Orange Alliance_ directory have 755 permissions. This [article](http://www.elated.com/articles/understanding-permissions/) explains what the numbers means nicely.
 
-#### Port
+### Port
 The default port is 80 and most ISP do not allow you to use port 80, meaning you have to change the external port.
 
 You'll also have to port forward your new port with your router.  
