@@ -2,6 +2,8 @@ This article outlines the installation of _The Orange Alliance_ environment on a
 
 It's **recommended** you know some basic terminal commands, you can use this [article](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing-Terminal) to review a few.
 
+**WARNING**: No data will show if you're installing _The Orange Alliance_ v1.0.0-beta release.
+
 ### Environment:
 * [SSH](#ssh) - Connect to your computer/server
 * [Update](#update) - Updates and Upgrades Raspbian 
