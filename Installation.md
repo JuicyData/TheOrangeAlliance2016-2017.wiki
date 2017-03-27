@@ -124,6 +124,8 @@ $ git clone "https://github.com/TheOrangeAllianceNet/TheOrangeAlliance.git"
 This is probably the hardest part of the installation.
 This [article](https://julienrenaux.fr/2015/04/06/changing-apache2-document-root-in-ubuntu-14-x/) really helped configure Apache2 to the correct directory. If you follow each step it'll almost work.
 
+DocumentRoot is the same as running the command `pwd` in the html folder of where TheOrangeAlliance was installed with `/` at the end of it; For instance: `/root/TheOrangeAlliance/html/`.
+
 **Tip**: when using the `nano` editor in terminal to select options use the 'Control' key. i.e. to exit press 'Control' and 'x' at the same time.  
 
 After you've complete the article there are certain files you have to make sure have correct permissions.
@@ -142,6 +144,14 @@ Running this command will show you all the ip you have on your computer, eth is 
 $ ifconfig
 ````
 If you used SSH then you should already know your internal ip of your server.  
+
+You'll have to change the port that Apache2 is listening from.
+````bash
+cd /etc/apache2
+nano ports.conf 
+````
+Change `Listen 80` to which ever port you'll be using internally.  
+
 **Advice**: by this step your Apache2 server should be running, you can test this by going to a browser and typing in 192.168.1.## (the number depends on the internal ip of the computer hosting the server).
 
 ### Testing
@@ -150,4 +160,4 @@ Go to google and search 'whats my ip' and paste that into your browser as [your 
 
 If you are stuck or there is an issue with this wiki then contact us at contact@theorangealliance.net.
 
-_By [Michael Leonffu](/MichaelLeonffu) March 26, 2017_
+_By [Michael Leonffu](/MichaelLeonffu) March 26, 2017; Last edited by [Michael Leonffu](/MichaelLeonffu) March 27, 2017_
