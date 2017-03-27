@@ -8,6 +8,7 @@ You should either have PuTTY or Terminal, a program with SSH server capabilities
 * [SSH](#ssh) - Connect to the server via SSH
 * [Navigation](#navigation) - Navigate to development directories
 * [Scripts](#scripts) - Execute scripts
+* [Permissions](#permissions) - Permissions
 * [Other](#other) - Other useful commands
 
 ### Resources
@@ -83,6 +84,13 @@ $ python [python_script]
 ````
 **Advice:** Stuck in your python? use Control-C to interrupt the script
 
+### Permissions
+You can use this command to change the read, write, and execute permissions of files and directories:
+````bash
+$ chmod [permission_values] [file]
+````
+Refer to this [article](http://www.elated.com/articles/understanding-permissions/) for permission_values; 755 is likely the value you want to use though.
+
 ### Other
 Some other commands that will help you:  
 * [man](#man) - Display manual for command
@@ -113,16 +121,16 @@ $ exit
 ### Directories
 There are currently two directories you'll ever need:
 #### Backend (Python):  
-`/developer/TheOrangeAlliance/python`  
+`/root/TheOrangeAlliance/python`  
 #### Frontend (HTML, CSS, AJAX, PHP):  
-`/var/www/html`  
+`/root/TheOrangeAlliance/html`  
 I have only been to that directory once: when getting the `pwd` for it to paste here  
-**Advice:** `/` at the beginning means root directory, the directory that holds all other directories  
+**Tip:** `/` at the beginning means root directory, the directory that holds all other directories  
 
 ### Cheat Sheet (Backend)
 If you're reading this then stop and go back and figure out how to do it; if you are coming back then: Welcome.
 1. Run the `ssh` command
-2. Go to backend workspace directory: `cd /developer/TheOrangeAlliance/python`
+2. Go to backend workspace directory: `cd /root/TheOrangeAlliance/python`
 3. Check you're in the right directory: `pwd`
 4. Use `ls` to find your python script
 4. Running your script: `python myPythonScript.py`  
@@ -132,6 +140,12 @@ If you're reading this then stop and go back and figure out how to do it; if you
 7. Go look at some [tutorials](#tutorials)
 
 ### Tutorials
-I'm glad you are here
+I'm glad you are here 🙃   
+**Inspiration**: the founders and developers, being high schoolers, knew nothing other than some HTML and used theses resources (and google!) to create all of _The Orange Alliance_.  
 
-🙃 
+[Tutorialspoint](https://www.tutorialspoint.com/index.htm) — MongoDB, Python, PHP, HTML CSS, Command Line (UNIX)  
+[Codecademy](https://www.codecademy.com/learn) — PHP, Python, HTML, CSS, Command Line (UNIX), git, JQuery   
+[W3schools](https://www.w3schools.com) — HTML, CSS, PHP, AJAX, JQuery   
+[Github](https://guides.github.com) — GitHub!!!!  
+
+_By [Michael Leonffu](/MichaelLeonffu) March 26, 2017; Last edited by [Michael Leonffu](/MichaelLeonffu) March 27, 2017_
