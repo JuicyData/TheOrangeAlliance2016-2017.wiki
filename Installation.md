@@ -1,5 +1,7 @@
 This article outlines the installation of _The Orange Alliance_ environment on a raspberry pi running Raspbian.
 
+It's **recommended** you know some basic terminal commands, you can use this [article](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing-Terminal) to review a few.
+
 ### Environment:
 * [SSH](#ssh) - Connect to your computer/server
 * [Update](#update) - Updates and Upgrades Raspbian 
@@ -18,53 +20,71 @@ This article outlines the installation of _The Orange Alliance_ environment on a
 ## Environment 
 Setting up all the programs needed to run _The Orange Alliance_
 
+This command will be reused several times, installs program with superuser permissions:  
+````bash
+$ sudo apt-get [program]
+````
+
 ### SSH
 You can connect to the server with the `ssh` command:
 ````bash  
 $ ssh -p [port] [hostname]@[hostIP]
 ````  
-If successful you will be in the home directory for the user which is `~/.`  
 **Tip**: you do not have to use SSH, if you open terminal though the graphical interface (if you have a monitor connected to the server) it is the same process.
 
 #### Update
+This makes sure you are using the most current version of Raspbian.  
 
 ````bash
 $ sudo apt-get update && sudo apt-get upgrade
 ````
 
 #### Apache2
+Apache2 is the HTML sever we are using.
 
 ````bash
 $ sudo apt-get install apache2
 ````
 
 #### PHP
+PHP is the script which communicates to the backend database.  
 
+To install PHP:  
 ````bash
 $ sudo apt-get install libapache2-mod-php5 php5
 ````
 
+Make sure that both PHP and Apache2 installed properly:  
 ````bash
 $ cd /var/www/html | ls -laG
 ````
+You should see some files, `index.php`; in the same directory.  
+To see contents of the file:  
+````bash
+$ cat index.php
+````
 
 #### PHPxMongoDB
+In order for PHP to be able to communicate with MongoDB install the PHPxMongoDB driver for PHP.  
+This [article](http://blog.programster.org/debian-8-install-mongodb-php-driver/) does a good brief explanation of the installation process.  
 
-http://blog.programster.org/debian-8-install-mongodb-php-driver/
-
+This command installs developer tools to install the MongoDB driver:  
 ````bash
 $ sudo apt-get install php5-dev php5-cli php-pear -y
 ````
 
+This is the command that uses the tools installed above to install MongoDB Driver.
 ````bash
 $ sudo pecl install mongo  
 ````
-answer 'no'
+It'll prompt something and answer 'no'.  
 
+Next you want to use this command to enter into the nano editor and make a file called `phpinibash.sh`
 ````bash
 $ sudo nano phpinibash.sh
 ````
 
+Once you're in the editor copy and paste this:
 ````bash
 #!/bin/bash
 SEARCH='; If you wish to have an extension loaded automatically, use the following'
@@ -77,13 +97,15 @@ sudo sed -i "s:$SEARCH:$REPLACE:" $CLI_FILEPATH
 # Restart Apache to take effect
 sudo service apache2 restart
 ````
-Control + X, Shift + Y, Enter
+Type in; Control + X, Shift + Y, then Enter to leave the nano editor once you are done.  
 
-
+Set execute permissions to `phpinibash.sh` and run it.  
 ````bash
-sudo chmod +x phpinibash.sh
+$ sudo chmod +x phpinibash.sh
+$ ./phpinibash.sh
 ````
 
+To make sure it all works this command should return something.
 ````bash
 $ php --ri mongo
 ````
