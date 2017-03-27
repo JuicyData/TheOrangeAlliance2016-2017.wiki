@@ -4,6 +4,8 @@ It's **recommended** you know some basic terminal commands, you can use this [ar
 
 **WARNING**: No data will show if you're installing _The Orange Alliance_ v1.0.0-beta release.
 
+**Developers**: you do not need to do a full installation of _The Orange Alliance_ to develop (with the exception of AJAX and MongoDB). Refer to [Local Development Environment](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Local-Development-Environment) for a lighter and easier development environment setup.
+
 ### Environment:
 * [SSH](#ssh) - Connect to your computer/server
 * [Update](#update) - Updates and Upgrades Raspbian 
