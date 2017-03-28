@@ -11,11 +11,6 @@ You should either have PuTTY or Terminal, a program with SSH server capabilities
 * [Permissions](#permissions) - Permissions
 * [Other](#other) - Other useful commands
 
-### Resources
-* [Directories](#directories) - Where all the files are located
-* [Other](#other) - You really can't figure it out
-* [Tutorials](#tutorials) - You know you're awesome when you go beyond this wiki page
-
 ---
 
 **WARNING** Mostly everything in terminal is case-sensitive!
@@ -116,18 +111,9 @@ Logs you out of your user, you can use this to exit the user `root` and go back 
 $ exit
 ````
 
----
+--- 
 
-### Directories
-There are currently two directories you'll ever need:
-#### Backend (Python):  
-`/root/TheOrangeAlliance/python`  
-#### Frontend (HTML, CSS, AJAX, PHP):  
-`/root/TheOrangeAlliance/html`  
-I have only been to that directory once: when getting the `pwd` for it to paste here  
-**Tip:** `/` at the beginning means root directory, the directory that holds all other directories  
-
-### Cheat Sheet (Backend)
+### Cheat Sheet (Backend) **LEGACY**
 If you're reading this then stop and go back and figure out how to do it; if you are coming back then: Welcome.
 1. Run the `ssh` command
 2. Go to backend workspace directory: `cd /root/TheOrangeAlliance/python`
@@ -137,15 +123,6 @@ If you're reading this then stop and go back and figure out how to do it; if you
 **Disclaimer:** I cannot guess your script name, replace `myPythonScript.py` with whatever your python script is called, this is a case-sensitive command 
 5. Stuck in python, do you deserve it? Use Control-C to attempt to interrupt python
 6. When you're done do `exit`
-7. Go look at some [tutorials](#tutorials)
-
-### Tutorials
-I'm glad you are here 🙃   
-**Inspiration**: the founders and developers, being high schoolers, knew nothing other than some HTML and used theses resources (and google!) to create all of _The Orange Alliance_.  
-
-[Tutorialspoint](https://www.tutorialspoint.com/index.htm) — MongoDB, Python, PHP, HTML CSS, Command Line (UNIX)  
-[Codecademy](https://www.codecademy.com/learn) — PHP, Python, HTML, CSS, Command Line (UNIX), git, JQuery   
-[W3schools](https://www.w3schools.com) — HTML, CSS, PHP, AJAX, JQuery   
-[Github](https://guides.github.com) — GitHub!!!!  
+7. Go look at some [tutorials](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing)
 
 _By [Michael Leonffu](/MichaelLeonffu) March 26, 2017; Last edited by [Michael Leonffu](/MichaelLeonffu) March 27, 2017_
