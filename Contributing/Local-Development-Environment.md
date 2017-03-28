@@ -1,5 +1,7 @@
 Setting up a local development environment is an important step to start developing. This page will outline how to set up the minimalistic development environment for The Orange Alliance. Supported development platforms are: HTML, CSS, and Python.
 
+**This python [article](https://packaging.python.org/installing/) might also help**
+
 ## macOS
 
 Programs to install:
@@ -24,9 +26,7 @@ $ python -m easy_install pymongo
 ````
 
 ### Github
-Yay now you have all the programs you need to develop! All you need next are the tools to develop; Github Desktop is an easy way to pull, commit, and push code you change.
-
-[Github Desktop Download Page](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
+Yay now you have all the programs you need to develop! All you need next are the tools to develop; Github Desktop is an easy way to pull, commit, and push code you change.  
 
 Once installed go to the [repository](/TheOrangeAllianceNet/TheOrangeAlliance) and go to 'clone or download' then click desktop to open it in GitHub Desktop. 
 
@@ -66,9 +66,7 @@ python -m easy_install pymongo
 ````
 
 ### Github
-Yay now you have all the programs you need to develop! All you need next are the tools to develop; Github Desktop is an easy way to pull, commit, and push code you change.
-
-[Github Desktop Download Page](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
+Yay now you have all the programs you need to develop! All you need next are the tools to develop; Github Desktop is an easy way to pull, commit, and push code you change.  
 
 Once installed go to the [repository](/TheOrangeAllianceNet/TheOrangeAlliance) and go to 'clone or download' then click desktop to open it in GitHub Desktop. 
 
@@ -80,3 +78,5 @@ Once installed go to the [repository](/TheOrangeAllianceNet/TheOrangeAlliance) a
 This is the editor of my preference, it makes things colorful.
 
 [Sublime Download page](https://www.sublimetext.com/3)
+
+_By [Michael Leonffu](/MichaelLeonffu) & [Cameron DeMille](/CameronDeMille) March 25, 2017; Last edited by [Michael Leonffu](/MichaelLeonffu) March 27, 2017_
