@@ -2,6 +2,12 @@
 
 [Installation](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Installation)
 
+* [Installation](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Installation)
+
+* [Installation Mac OS X](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Installation_Mac_OS_X)
+
+* [Installation Mac OS X](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/InstallationLEGACY)
+
 [Contributing](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Contributing)
 
 * [Local Development Environment](/TheOrangeAllianceNet/TheOrangeAlliance/wiki/Local-Development-Environment)
